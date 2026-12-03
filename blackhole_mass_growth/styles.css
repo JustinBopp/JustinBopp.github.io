@@ -264,6 +264,22 @@
   overflow-wrap: anywhere;
 }
 
+.folder-tree {
+  overflow-x: auto;
+  margin: 1rem 0;
+  padding: 1rem 1.15rem;
+  border: 1px solid var(--workspace-line);
+  border-radius: 14px;
+  background: #0b0b0b;
+  color: #e6e6e6;
+  line-height: 1.55;
+}
+
+.folder-tree code {
+  padding: 0;
+  background: transparent;
+}
+
 .chapter-list {
   display: grid;
   gap: 0.8rem;

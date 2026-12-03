@@ -5,7 +5,7 @@
     <meta name="viewport" content="width=device-width, initial-scale=1" />
     <title>Python Assignments | Stellar Collapse Project</title>
     <meta name="robots" content="noindex, nofollow" />
-    <meta name="description" content="Planned Python analysis assignments for the stellar-collapse project." />
+    <meta name="description" content="Downloadable Python analysis assignments for the stellar-collapse project." />
     <link rel="stylesheet" href="/assets/css/site.css" />
     <link rel="stylesheet" href="/blackhole_mass_growth/styles.css" />
   </head>
@@ -38,15 +38,34 @@
           <p class="eyebrow">Python Assignments</p>
           <h1>Build the Analysis One Step at a Time</h1>
           <p>
-            Scripts will be posted here as the project develops. Each assignment is designed to
-            produce one reusable skill or analysis component for the final project.
+            Download each assignment as it becomes available. The scripts contain guided blanks
+            rather than completed answers, so each one builds a reusable analysis skill for the final project.
           </p>
         </section>
 
         <section class="panel">
-          <div class="empty-state">
-            <strong>Script downloads are being prepared.</strong>
-            <span>The assignment sequence is available below; downloadable Python files will appear beside each task.</span>
+          <h2>Set Up the Project Folder</h2>
+          <p>
+            The scripts use their own location to find the data. Create this folder structure before running
+            Assignment 1. Download the <a href="/blackhole_mass_growth/downloads/data/turb0spin0.zip" download>control model</a>,
+            unzip it inside <code>data/</code>, and place the Python assignments inside <code>python_scripts/</code>.
+          </p>
+          <pre class="folder-tree"><code>blackhole_mass_growth/
+|-- data/
+|   `-- turb0spin0/
+|       |-- run/
+|       |-- run2/
+|       |-- parameters.txt
+|       `-- tbounce.dat
+|-- python_scripts/
+|   |-- 01_load_and_inspect.py
+|   `-- 02_plot_one_model.py
+`-- figures/                 # Assignment 2 creates this folder</code></pre>
+          <div class="callout">
+            <p>
+              Install NumPy before Assignment 1. Assignment 2 also requires Matplotlib. Keep the original
+              data files unchanged; scripts should only read them.
+            </p>
           </div>
         </section>
 
@@ -60,13 +79,13 @@
             <span class="phase-number">SCRIPT 01</span>
             <h2>Load and Inspect</h2>
             <p>Read one whitespace-delimited data file, inspect its dimensions, and identify its columns.</p>
-            <p class="download-meta">01_load_and_inspect.py - Coming soon</p>
+            <a class="button button-primary" href="/blackhole_mass_growth/downloads/python/01_load_and_inspect.py" download>Download Assignment 1</a>
           </article>
           <article class="phase-card">
             <span class="phase-number">SCRIPT 02</span>
-            <h2>Plot One Diagnostic</h2>
-            <p>Create a labeled time-series plot and save it in a reproducible output format.</p>
-            <p class="download-meta">02_plot_one_diagnostic.py - Coming soon</p>
+            <h2>Plot One Model</h2>
+            <p>Plot central density and shock radius for the control model, convert centimeters to kilometers, and save the figure.</p>
+            <a class="button button-primary" href="/blackhole_mass_growth/downloads/python/02_plot_one_model.py" download>Download Assignment 2</a>
           </article>
           <article class="phase-card">
             <span class="phase-number">SCRIPT 03</span>
