@@ -1,0 +1,135 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Stellar Collapse Project | Justin Bopp</title>
+    <!-- This keeps search engines from listing the page. It does not make the URL private. -->
+    <meta name="robots" content="noindex, nofollow" />
+    <meta
+      name="description"
+      content="An unlisted computational astrophysics workspace for studying stellar collapse and black-hole growth."
+    />
+    <link rel="stylesheet" href="/assets/css/site.css" />
+    <link rel="stylesheet" href="/blackhole_mass_growth/styles.css" />
+  </head>
+  <body class="workspace-page">
+    <!--
+      HIDDEN PROJECT HUB
+      ==================
+      Share this page directly at:
+      JustinBopp.github.io/blackhole_mass_growth/
+
+      It is intentionally NOT linked from the main website navigation.
+      The noindex tag above discourages search indexing, but anyone with the URL can open it.
+
+      The four cards below point to the major sections. If you add a fifth section later,
+      copy one <article class="route-card"> block and update its number, text, and link.
+    -->
+    <div class="site-shell">
+      <header class="site-header">
+        <a class="site-brand" href="/blackhole_mass_growth/">
+          Collapse Lab
+          <span>Project workspace</span>
+        </a>
+        <nav class="site-nav" aria-label="Project navigation">
+          <a class="is-active" href="/blackhole_mass_growth/">Hub</a>
+          <a href="/blackhole_mass_growth/project-guide/">Guide</a>
+          <a href="/blackhole_mass_growth/background/">Background</a>
+          <a href="/blackhole_mass_growth/data/">Data</a>
+          <a href="/blackhole_mass_growth/python/">Python</a>
+        </nav>
+      </header>
+
+      <main class="page-layout">
+        <section class="page-intro workspace-hero">
+          <p class="eyebrow workspace-kicker">Computational Astrophysics Project</p>
+          <h1>From Stellar Collapse to Black-Hole Growth</h1>
+          <p>
+            A guided workspace for learning how rotation and turbulent support affect the collapse
+            of a massive star, the birth of a black hole, and its later growth through accretion.
+          </p>
+        </section>
+
+        <section class="panel">
+          <p class="eyebrow">The Main Questions</p>
+          <div class="question-grid">
+            <article class="question-card">
+              <span class="route-number">QUESTION 01</span>
+              <h2>Collapse</h2>
+              <p>How do rotation and turbulent support change the accretion history?</p>
+            </article>
+            <article class="question-card">
+              <span class="route-number">QUESTION 02</span>
+              <h2>Black-Hole Birth</h2>
+              <p>How do those effects change formation time, birth mass, and birth spin?</p>
+            </article>
+            <article class="question-card">
+              <span class="route-number">QUESTION 03</span>
+              <h2>Growth</h2>
+              <p>Given a seed black hole, how does its mass change under different accretion assumptions?</p>
+            </article>
+          </div>
+        </section>
+
+        <!-- SECTION CARDS: keep these links synchronized with the navigation above. -->
+        <section class="route-grid" aria-label="Project sections">
+          <article class="route-card">
+            <span class="route-number">01 / PLAN</span>
+            <h2>Project Guide</h2>
+            <p>
+              Follow the project phases from orientation and plotting one simulation through model
+              comparison, black-hole growth, and a final scientific report.
+            </p>
+            <a class="button button-primary" href="/blackhole_mass_growth/project-guide/">Open Guide</a>
+          </article>
+
+          <article class="route-card">
+            <span class="route-number">02 / LEARN</span>
+            <h2>Physics Background</h2>
+            <p>
+              Review core collapse, bounce, protoneutron stars, accretion, rotation, turbulence,
+              neutrinos, black-hole formation, units, and responsible interpretation.
+            </p>
+            <a class="button button-primary" href="/blackhole_mass_growth/background/">Read Background</a>
+          </article>
+
+          <article class="route-card">
+            <span class="route-number">03 / ANALYZE</span>
+            <h2>Data Library</h2>
+            <p>
+              Download the four simulation models, inspect the file formats, and compare the
+              rotation/turbulence experiment matrix.
+            </p>
+            <a class="button button-primary" href="/blackhole_mass_growth/data/">Browse Data</a>
+          </article>
+
+          <article class="route-card">
+            <span class="route-number">04 / CODE</span>
+            <h2>Python Assignments</h2>
+            <p>
+              This section is ready for downloadable analysis scripts as they are written. The
+              planned sequence is already organized by scientific task.
+            </p>
+            <a class="button button-primary" href="/blackhole_mass_growth/python/">View Assignments</a>
+          </article>
+        </section>
+
+        <section class="panel">
+          <h2>Suggested Starting Point</h2>
+          <p>
+            Begin with the <a href="/blackhole_mass_growth/project-guide/">Project Guide</a>, then use
+            the <a href="/blackhole_mass_growth/background/">Physics Background</a> as a reference.
+            The control simulation, <code>turb0spin0</code>, is the best first dataset because it
+            includes neither rotation nor added turbulent support.
+          </p>
+        </section>
+      </main>
+
+      <footer class="site-footer">
+        <p>Justin Bopp</p>
+        <p class="footer-muted">Unlisted educational project workspace</p>
+      </footer>
+    </div>
+  </body>
+</html>

@@ -1,0 +1,327 @@
+/*
+  UNDERGRAD PROJECT WORKSPACE
+  ===========================
+  This file only styles pages inside /blackhole_mass_growth/.
+  The main website styles still come from /assets/css/site.css.
+
+  To change the accent used for rules and labels, edit --workspace-accent.
+  The palette intentionally stays black, white, and gray to match the site.
+*/
+
+.workspace-page {
+  --workspace-accent: #f0f0f0;
+  --workspace-line: rgba(255, 255, 255, 0.16);
+  --workspace-soft: rgba(255, 255, 255, 0.055);
+  background:
+    linear-gradient(rgba(255, 255, 255, 0.025) 1px, transparent 1px),
+    linear-gradient(90deg, rgba(255, 255, 255, 0.025) 1px, transparent 1px),
+    radial-gradient(circle at 20% 0%, rgba(255, 255, 255, 0.1), transparent 28rem),
+    #080808;
+  background-size: 40px 40px, 40px 40px, auto, auto;
+}
+
+.workspace-page .site-shell {
+  --max-width: 1180px;
+}
+
+.workspace-page .site-header {
+  border-radius: 20px;
+}
+
+.workspace-page .site-brand span {
+  display: block;
+  color: var(--muted);
+  font-size: 0.68rem;
+  font-weight: 400;
+  letter-spacing: 0.12em;
+}
+
+.workspace-hero {
+  position: relative;
+  overflow: hidden;
+  padding: clamp(2rem, 6vw, 5rem);
+}
+
+.workspace-hero::after {
+  position: absolute;
+  right: clamp(1rem, 6vw, 5rem);
+  bottom: -4.5rem;
+  width: 13rem;
+  height: 13rem;
+  border: 1px solid rgba(255, 255, 255, 0.12);
+  border-radius: 50%;
+  box-shadow:
+    0 0 0 2rem rgba(255, 255, 255, 0.018),
+    0 0 0 4rem rgba(255, 255, 255, 0.012);
+  content: "";
+}
+
+.workspace-hero h1 {
+  position: relative;
+  z-index: 1;
+  max-width: 18ch;
+  font-size: clamp(2rem, 5vw, 4.6rem);
+  letter-spacing: -0.035em;
+}
+
+.workspace-hero p {
+  position: relative;
+  z-index: 1;
+  max-width: 68ch;
+}
+
+.workspace-kicker {
+  display: flex;
+  align-items: center;
+  gap: 0.75rem;
+}
+
+.workspace-kicker::before {
+  width: 2.5rem;
+  height: 1px;
+  background: var(--workspace-accent);
+  content: "";
+}
+
+.workspace-nav-note {
+  margin: 0;
+  color: var(--muted);
+  font-size: 0.92rem;
+}
+
+.route-grid,
+.model-grid,
+.phase-grid,
+.question-grid {
+  display: grid;
+  gap: 1rem;
+}
+
+.route-grid,
+.model-grid {
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+}
+
+.question-grid {
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+}
+
+.route-card,
+.model-card,
+.phase-card,
+.question-card {
+  padding: clamp(1.25rem, 3vw, 2rem);
+  border: 1px solid var(--workspace-line);
+  border-radius: 20px;
+  background: linear-gradient(145deg, rgba(255, 255, 255, 0.06), rgba(255, 255, 255, 0.018));
+}
+
+.route-card {
+  display: flex;
+  min-height: 15rem;
+  flex-direction: column;
+}
+
+.route-card .button {
+  align-self: flex-start;
+  margin-top: auto;
+}
+
+.route-number,
+.phase-number {
+  color: #a8a8a8;
+  font-family: "SFMono-Regular", Consolas, monospace;
+  font-size: 0.82rem;
+  letter-spacing: 0.12em;
+}
+
+.route-card h2,
+.model-card h2,
+.phase-card h2,
+.question-card h2 {
+  margin: 0.55rem 0 0.65rem;
+}
+
+.workspace-page .panel a:not(.button),
+.workspace-page .route-card a:not(.button),
+.workspace-page .phase-card a:not(.button) {
+  text-decoration: underline;
+  text-decoration-color: rgba(255, 255, 255, 0.35);
+  text-underline-offset: 0.2em;
+}
+
+.workspace-page .panel a:hover:not(.button),
+.workspace-page .route-card a:hover:not(.button),
+.workspace-page .phase-card a:hover:not(.button) {
+  text-decoration-color: #ffffff;
+}
+
+.workspace-subnav {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.55rem;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.workspace-subnav a {
+  display: inline-flex;
+  padding: 0.55rem 0.85rem;
+  border: 1px solid var(--workspace-line);
+  border-radius: 999px;
+  color: var(--muted);
+}
+
+.workspace-subnav a:hover,
+.workspace-subnav a[aria-current="page"] {
+  background: rgba(255, 255, 255, 0.09);
+  color: #ffffff;
+}
+
+.phase-grid {
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+}
+
+.phase-card ul,
+.question-card ul {
+  margin-bottom: 0;
+  padding-left: 1.15rem;
+  color: var(--muted);
+}
+
+.phase-card li,
+.question-card li {
+  margin-top: 0.45rem;
+}
+
+.callout {
+  padding: 1.2rem 1.35rem;
+  border-left: 3px solid #d8d8d8;
+  border-radius: 0 14px 14px 0;
+  background: var(--workspace-soft);
+}
+
+.callout p:last-child {
+  margin-bottom: 0;
+}
+
+.table-scroll {
+  overflow-x: auto;
+  border: 1px solid var(--workspace-line);
+  border-radius: 16px;
+}
+
+.workspace-table {
+  width: 100%;
+  border-collapse: collapse;
+  min-width: 680px;
+}
+
+.workspace-table th,
+.workspace-table td {
+  padding: 0.9rem 1rem;
+  border-bottom: 1px solid rgba(255, 255, 255, 0.1);
+  text-align: left;
+  vertical-align: top;
+}
+
+.workspace-table th {
+  color: #ffffff;
+  font-size: 0.82rem;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+}
+
+.workspace-table td {
+  color: var(--muted);
+}
+
+.workspace-table tbody tr:last-child td {
+  border-bottom: 0;
+}
+
+.tag-row {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.45rem;
+  margin: 0.9rem 0;
+}
+
+.tag {
+  padding: 0.25rem 0.6rem;
+  border: 1px solid var(--workspace-line);
+  border-radius: 999px;
+  color: #d8d8d8;
+  font-size: 0.82rem;
+}
+
+.download-meta {
+  margin: 0.75rem 0 1rem;
+  color: #a8a8a8;
+  font-family: "SFMono-Regular", Consolas, monospace;
+  font-size: 0.8rem;
+  overflow-wrap: anywhere;
+}
+
+.chapter-list {
+  display: grid;
+  gap: 0.8rem;
+}
+
+.chapter-list details {
+  border: 1px solid var(--workspace-line);
+  border-radius: 16px;
+  background: rgba(255, 255, 255, 0.025);
+}
+
+.chapter-list summary {
+  padding: 1rem 1.2rem;
+  color: #ffffff;
+  cursor: pointer;
+  font-weight: 700;
+}
+
+.chapter-content {
+  padding: 0 1.2rem 1.2rem;
+}
+
+.chapter-content p:last-child {
+  margin-bottom: 0;
+}
+
+.empty-state {
+  padding: 1.5rem;
+  border: 1px dashed rgba(255, 255, 255, 0.25);
+  border-radius: 16px;
+  background: rgba(255, 255, 255, 0.018);
+}
+
+.empty-state strong {
+  display: block;
+  margin-bottom: 0.35rem;
+  color: #ffffff;
+}
+
+@media (max-width: 900px) {
+  .route-grid,
+  .model-grid,
+  .phase-grid,
+  .question-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .route-card {
+    min-height: 0;
+  }
+}
+
+@media (max-width: 640px) {
+  .workspace-page .site-header {
+    position: static;
+  }
+
+  .workspace-hero::after {
+    opacity: 0.55;
+  }
+}

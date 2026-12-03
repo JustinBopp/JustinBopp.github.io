@@ -1,0 +1,5 @@
+model,original_simulation,short_label,rotation,turbulence,bounce_time_absolute_s,bh_formation_time_postbounce_s,birth_mass_msun,birth_angular_momentum_erg_s,dimensionless_birth_spin
+turb1spin1,HE16H_onethird_new,full,true,true,0.36026493409282817,0.9774232719071718,2.3450411059759513,2.673263378541155e49,0.5522271086839242
+turb1spin0,HE16H_onethird_spin0,turbulence_only,false,true,0.35207092085069214,0.6068874127493079,2.336341942800243,0.0,0.0
+turb0spin1,HE16H_turb0,rotation_only,true,false,0.36026353747371903,0.7060681415262808,2.419377142727826,3.3350168479586373e49,0.6472436205210804
+turb0spin0,HE16H_turb0spin0,control,false,false,0.35207092085069214,0.5807514972493079,2.3153206701634925,0.0,0.0

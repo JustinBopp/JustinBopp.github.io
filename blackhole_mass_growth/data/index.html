@@ -1,0 +1,155 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Data Library | Stellar Collapse Project</title>
+    <meta name="robots" content="noindex, nofollow" />
+    <meta name="description" content="Downloadable stellar-collapse simulation datasets and format documentation." />
+    <link rel="stylesheet" href="/assets/css/site.css" />
+    <link rel="stylesheet" href="/blackhole_mass_growth/styles.css" />
+  </head>
+  <body class="workspace-page">
+    <!--
+      DATA PAGE EDITING NOTES
+      =======================
+      Each downloadable model is one <article class="model-card"> block.
+      The public model names intentionally differ from the original simulation directories.
+
+      Public name   Original source directory
+      turb1spin1    HE16H_onethird_new
+      turb1spin0    HE16H_onethird_spin0
+      turb0spin1    HE16H_turb0
+      turb0spin0    HE16H_turb0spin0
+
+      See /blackhole_mass_growth/README.md for archive replacement instructions.
+    -->
+    <div class="site-shell">
+      <header class="site-header">
+        <a class="site-brand" href="/blackhole_mass_growth/">Collapse Lab<span>Project workspace</span></a>
+        <nav class="site-nav" aria-label="Project navigation">
+          <a href="/blackhole_mass_growth/">Hub</a>
+          <a href="/blackhole_mass_growth/project-guide/">Guide</a>
+          <a href="/blackhole_mass_growth/background/">Background</a>
+          <a class="is-active" href="/blackhole_mass_growth/data/">Data</a>
+          <a href="/blackhole_mass_growth/python/">Python</a>
+        </nav>
+      </header>
+
+      <main class="page-layout">
+        <section class="page-intro">
+          <p class="eyebrow">Data Library</p>
+          <h1>Four Models, Two Physical Effects</h1>
+          <p>
+            The simulation set switches rotation and turbulent support on and off, creating a compact
+            comparison matrix. Every download is a ZIP containing one complete, consistently named folder.
+          </p>
+        </section>
+
+        <section class="panel">
+          <h2>Experiment Matrix</h2>
+          <div class="table-scroll">
+            <table class="workspace-table">
+              <thead>
+                <tr><th>Download Name</th><th>Rotation</th><th>Turbulence</th><th>Role</th></tr>
+              </thead>
+              <tbody>
+                <tr><td><code>turb1spin1</code></td><td>On</td><td>On</td><td>Full model</td></tr>
+                <tr><td><code>turb1spin0</code></td><td>Off</td><td>On</td><td>Turbulence-only comparison</td></tr>
+                <tr><td><code>turb0spin1</code></td><td>On</td><td>Off</td><td>Rotation-only comparison</td></tr>
+                <tr><td><code>turb0spin0</code></td><td>Off</td><td>Off</td><td>Control model</td></tr>
+              </tbody>
+            </table>
+          </div>
+        </section>
+
+        <!-- MODEL DOWNLOADS: replace an href if an archive filename changes. -->
+        <section class="model-grid" aria-label="Model downloads">
+          <article class="model-card">
+            <span class="route-number">FULL MODEL</span>
+            <h2>turb1spin1</h2>
+            <div class="tag-row"><span class="tag">Rotation on</span><span class="tag">Turbulence on</span></div>
+            <p>Original simulation directory: <code>HE16H_onethird_new</code></p>
+            <p class="download-meta">ZIP -> turb1spin1/ -> run/, run2/, parameters.txt, tbounce.dat</p>
+            <a class="button button-primary" href="/blackhole_mass_growth/downloads/data/turb1spin1.zip" download>Download Model</a>
+          </article>
+
+          <article class="model-card">
+            <span class="route-number">TURBULENCE ONLY</span>
+            <h2>turb1spin0</h2>
+            <div class="tag-row"><span class="tag">Rotation off</span><span class="tag">Turbulence on</span></div>
+            <p>Original simulation directory: <code>HE16H_onethird_spin0</code></p>
+            <p class="download-meta">ZIP -> turb1spin0/ -> run/, run2/, parameters.txt, tbounce.dat</p>
+            <a class="button button-primary" href="/blackhole_mass_growth/downloads/data/turb1spin0.zip" download>Download Model</a>
+          </article>
+
+          <article class="model-card">
+            <span class="route-number">ROTATION ONLY</span>
+            <h2>turb0spin1</h2>
+            <div class="tag-row"><span class="tag">Rotation on</span><span class="tag">Turbulence off</span></div>
+            <p>Original simulation directory: <code>HE16H_turb0</code></p>
+            <p class="download-meta">ZIP -> turb0spin1/ -> run/, run2/, parameters.txt, tbounce.dat</p>
+            <a class="button button-primary" href="/blackhole_mass_growth/downloads/data/turb0spin1.zip" download>Download Model</a>
+          </article>
+
+          <article class="model-card">
+            <span class="route-number">CONTROL</span>
+            <h2>turb0spin0</h2>
+            <div class="tag-row"><span class="tag">Rotation off</span><span class="tag">Turbulence off</span></div>
+            <p>Original simulation directory: <code>HE16H_turb0spin0</code></p>
+            <p class="download-meta">ZIP -> turb0spin0/ -> run/, run2/, parameters.txt, tbounce.dat</p>
+            <a class="button button-primary" href="/blackhole_mass_growth/downloads/data/turb0spin0.zip" download>Download Model</a>
+          </article>
+        </section>
+
+        <section class="panel">
+          <h2>Remnant Summary</h2>
+          <p>
+            This small CSV collects the model labels, bounce times, black-hole formation times,
+            birth masses, angular momenta, and dimensionless birth spins in one table.
+          </p>
+          <a class="button" href="/blackhole_mass_growth/downloads/data/remnant_summary.csv" download>Download remnant_summary.csv</a>
+        </section>
+
+        <section class="panel">
+          <h2>What Is Inside Each Model</h2>
+          <div class="table-scroll">
+            <table class="workspace-table">
+              <thead>
+                <tr><th>File or Folder</th><th>Purpose</th></tr>
+              </thead>
+              <tbody>
+                <tr><td><code>parameters.txt</code></td><td>Model configuration and simulation parameters.</td></tr>
+                <tr><td><code>tbounce.dat</code></td><td>The absolute simulation time of core bounce.</td></tr>
+                <tr><td><code>run/</code>, <code>run2/</code></td><td>Original and restarted time-series segments; inspect overlap before merging.</td></tr>
+                <tr><td><code>rho_c_t.dat</code></td><td>Central-density evolution.</td></tr>
+                <tr><td><code>shock_radius_t.dat</code></td><td>Shock-radius diagnostics over time.</td></tr>
+                <tr><td><code>accretion_rates.dat</code></td><td>Mass-accretion-rate diagnostics.</td></tr>
+                <tr><td><code>alpha_c_t.dat</code></td><td>Central lapse evolution, useful near black-hole formation.</td></tr>
+                <tr><td><code>r_rho1e11.dat</code></td><td>Radius associated with a density threshold of 10<sup>11</sup>.</td></tr>
+                <tr><td><code>M1_flux_lum.dat</code></td><td>Neutrino flux/luminosity diagnostics.</td></tr>
+                <tr><td><code>M1_net_heating.dat</code></td><td>Net neutrino-heating diagnostics.</td></tr>
+              </tbody>
+            </table>
+          </div>
+        </section>
+
+        <section class="panel">
+          <h2>Before Combining Files</h2>
+          <div class="callout">
+            <p>
+              Keep the downloaded data unchanged. Load <code>run/</code> and <code>run2/</code> separately,
+              compare their time ranges, convert each model using its own bounce time, and document how
+              duplicate or overlapping samples are handled.
+            </p>
+          </div>
+        </section>
+      </main>
+
+      <footer class="site-footer">
+        <p><a href="/blackhole_mass_growth/">Back to Project Hub</a></p>
+        <p class="footer-muted">Simulation data library</p>
+      </footer>
+    </div>
+  </body>
+</html>

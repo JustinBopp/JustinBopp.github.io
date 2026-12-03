@@ -1,0 +1,175 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Project Guide | Stellar Collapse Project</title>
+    <meta name="robots" content="noindex, nofollow" />
+    <meta name="description" content="Project phases and timeline for the stellar-collapse analysis project." />
+    <link rel="stylesheet" href="/assets/css/site.css" />
+    <link rel="stylesheet" href="/blackhole_mass_growth/styles.css" />
+  </head>
+  <body class="workspace-page">
+    <!--
+      PROJECT GUIDE EDITING NOTES
+      ===========================
+      Each project phase is one <article class="phase-card"> block below.
+      Copy a complete block to add a phase, then update its number, heading, and bullet list.
+      The week-by-week schedule is a normal HTML table near the bottom of this file.
+    -->
+    <div class="site-shell">
+      <header class="site-header">
+        <a class="site-brand" href="/blackhole_mass_growth/">Collapse Lab<span>Project workspace</span></a>
+        <nav class="site-nav" aria-label="Project navigation">
+          <a href="/blackhole_mass_growth/">Hub</a>
+          <a class="is-active" href="/blackhole_mass_growth/project-guide/">Guide</a>
+          <a href="/blackhole_mass_growth/background/">Background</a>
+          <a href="/blackhole_mass_growth/data/">Data</a>
+          <a href="/blackhole_mass_growth/python/">Python</a>
+        </nav>
+      </header>
+
+      <main class="page-layout">
+        <section class="page-intro">
+          <p class="eyebrow">Project Guide</p>
+          <h1>A Path Through the Project</h1>
+          <p>
+            The work begins with one simulation and builds toward a reproducible comparison of all
+            four models, followed by a simple black-hole growth experiment.
+          </p>
+        </section>
+
+        <section class="panel">
+          <h2>Learning Goals</h2>
+          <ul class="feature-list">
+            <li>Read scientific data files with Python and identify their units and columns.</li>
+            <li>Build clear plots with labeled axes, legends, and physically meaningful time coordinates.</li>
+            <li>Join restarted simulations without double counting or hiding discontinuities.</li>
+            <li>Use controlled model comparisons to separate the effects of rotation and turbulence.</li>
+            <li>Connect simulation measurements to a transparent black-hole growth model.</li>
+            <li>State what the data support, what they suggest, and what they cannot establish.</li>
+          </ul>
+        </section>
+
+        <!-- PROJECT PHASES: edit these cards when the assignment sequence changes. -->
+        <section class="phase-grid" aria-label="Project phases">
+          <article class="phase-card">
+            <span class="phase-number">PHASE 00</span>
+            <h2>Orientation</h2>
+            <ul>
+              <li>Review the physical story from stellar collapse through black-hole formation.</li>
+              <li>Set up Python, NumPy, pandas, and Matplotlib.</li>
+              <li>Learn the folder structure, model names, and basic command-line navigation.</li>
+            </ul>
+          </article>
+
+          <article class="phase-card">
+            <span class="phase-number">PHASE 01</span>
+            <h2>Meet One Simulation</h2>
+            <ul>
+              <li>Start with <code>turb0spin0/run</code>, the control model.</li>
+              <li>Load one data file, print its shape, and inspect the first rows.</li>
+              <li>Plot central density, shock radius, and accretion rate against time.</li>
+            </ul>
+          </article>
+
+          <article class="phase-card">
+            <span class="phase-number">PHASE 02</span>
+            <h2>Restarts and Cleaning</h2>
+            <ul>
+              <li>Compare <code>run/</code> and <code>run2/</code> before combining them.</li>
+              <li>Convert absolute simulation time to time after bounce.</li>
+              <li>Document sorting, duplicate handling, and any gaps in the time series.</li>
+            </ul>
+          </article>
+
+          <article class="phase-card">
+            <span class="phase-number">PHASE 03</span>
+            <h2>Accretion and Collapse</h2>
+            <ul>
+              <li>Measure black-hole formation time using the project definition.</li>
+              <li>Compare birth mass and, where applicable, birth angular momentum and spin.</li>
+              <li>Relate changes in the accretion history to the model inputs.</li>
+            </ul>
+          </article>
+
+          <article class="phase-card">
+            <span class="phase-number">PHASE 04</span>
+            <h2>Ask an Original Question</h2>
+            <ul>
+              <li>Choose a measurable comparison that uses at least two models.</li>
+              <li>Write a prediction before making the final plot.</li>
+              <li>Explain whether the evidence supports the prediction and identify uncertainties.</li>
+            </ul>
+          </article>
+
+          <article class="phase-card">
+            <span class="phase-number">PHASE 05</span>
+            <h2>From Birth Mass to Growth</h2>
+            <ul>
+              <li>Use a clearly stated accretion prescription to evolve the black-hole mass.</li>
+              <li>Test how growth changes with efficiency, duration, or available mass.</li>
+              <li>Keep simulation results separate from assumptions introduced by the growth model.</li>
+            </ul>
+          </article>
+
+          <article class="phase-card">
+            <span class="phase-number">PHASE 06</span>
+            <h2>Maximum Attainable Mass</h2>
+            <ul>
+              <li>Perform a parameter search over plausible model assumptions.</li>
+              <li>Identify limiting cases rather than presenting one number as universal.</li>
+              <li>Summarize which inputs dominate the final result.</li>
+            </ul>
+          </article>
+
+          <article class="phase-card">
+            <span class="phase-number">FINAL PRODUCT</span>
+            <h2>Scientific Report</h2>
+            <ul>
+              <li>Present the physical motivation, methods, results, and limitations.</li>
+              <li>Include reproducible scripts and publication-quality figures.</li>
+              <li>Distinguish measurements, interpretation, and speculation.</li>
+            </ul>
+          </article>
+        </section>
+
+        <section class="panel">
+          <h2>Suggested 14-Week Timeline</h2>
+          <div class="table-scroll">
+            <table class="workspace-table">
+              <thead>
+                <tr><th>Weeks</th><th>Focus</th><th>Milestone</th></tr>
+              </thead>
+              <tbody>
+                <tr><td>1-2</td><td>Orientation and physics background</td><td>Environment works; first notebook or script runs</td></tr>
+                <tr><td>3-4</td><td>One control simulation</td><td>Three correctly labeled diagnostic plots</td></tr>
+                <tr><td>5-6</td><td>Restarts and data cleaning</td><td>Reproducible merged time series</td></tr>
+                <tr><td>7-8</td><td>Four-model comparison</td><td>Formation-time and remnant-property table</td></tr>
+                <tr><td>9-10</td><td>Original question</td><td>Prediction, analysis, and evidence-based conclusion</td></tr>
+                <tr><td>11-12</td><td>Black-hole growth model</td><td>Parameter study and sensitivity plots</td></tr>
+                <tr><td>13-14</td><td>Synthesis</td><td>Final report, figures, and reproducible code</td></tr>
+              </tbody>
+            </table>
+          </div>
+        </section>
+
+        <section class="panel">
+          <h2>Analysis Guardrails</h2>
+          <div class="callout">
+            <p>
+              Never silently delete data, stitch restarts without checking overlap, or treat a
+              model-dependent estimate as a direct simulation measurement. Record every cleaning
+              choice and keep original files unchanged.
+            </p>
+          </div>
+        </section>
+      </main>
+
+      <footer class="site-footer">
+        <p><a href="/blackhole_mass_growth/">Back to Project Hub</a></p>
+        <p class="footer-muted">From Stellar Collapse to Black-Hole Growth</p>
+      </footer>
+    </div>
+  </body>
+</html>
