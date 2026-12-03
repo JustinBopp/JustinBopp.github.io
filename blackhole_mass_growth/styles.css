@@ -290,6 +290,169 @@
   margin-bottom: 0;
 }
 
+/* Beginner-guide components used on the Physics Background page. */
+.learning-path,
+.story-map,
+.concept-grid,
+.glossary-grid {
+  display: grid;
+  gap: 1rem;
+}
+
+.learning-path {
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  margin-top: 1.25rem;
+}
+
+.learning-step,
+.story-step,
+.concept-card,
+.glossary-item {
+  padding: 1.1rem;
+  border: 1px solid var(--workspace-line);
+  border-radius: 14px;
+  background: rgba(255, 255, 255, 0.025);
+}
+
+.learning-step strong,
+.story-step strong,
+.concept-card strong,
+.glossary-item strong {
+  display: block;
+  margin-bottom: 0.35rem;
+  color: #ffffff;
+}
+
+.learning-step p,
+.story-step p,
+.concept-card p,
+.glossary-item p {
+  margin: 0;
+}
+
+.story-map {
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  counter-reset: story-step;
+}
+
+.story-step {
+  position: relative;
+  padding-top: 3.25rem;
+  counter-increment: story-step;
+}
+
+.story-step::before {
+  position: absolute;
+  top: 1rem;
+  left: 1.1rem;
+  color: #a8a8a8;
+  content: "0" counter(story-step);
+  font-family: "SFMono-Regular", Consolas, monospace;
+  font-size: 0.78rem;
+  letter-spacing: 0.12em;
+}
+
+.concept-grid,
+.glossary-grid {
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+}
+
+.equation-box,
+.worked-example,
+.checkpoint {
+  margin: 1rem 0;
+  padding: 1rem 1.15rem;
+  border-radius: 14px;
+}
+
+.equation-box {
+  border: 1px solid rgba(255, 255, 255, 0.18);
+  background: #111111;
+}
+
+.equation {
+  margin: 0.65rem 0;
+  color: #ffffff;
+  font-family: "SFMono-Regular", Consolas, monospace;
+  font-size: clamp(1rem, 2vw, 1.2rem);
+  text-align: center;
+}
+
+.worked-example {
+  border-left: 3px solid #a8a8a8;
+  background: rgba(255, 255, 255, 0.035);
+}
+
+.checkpoint {
+  border: 1px dashed rgba(255, 255, 255, 0.28);
+  background: rgba(255, 255, 255, 0.018);
+}
+
+.worked-example strong,
+.checkpoint strong {
+  display: block;
+  margin-bottom: 0.4rem;
+  color: #ffffff;
+}
+
+.checkpoint ol,
+.checkpoint ul {
+  margin-bottom: 0;
+  padding-left: 1.25rem;
+  color: var(--muted);
+}
+
+.chapter-content h3 {
+  margin: 1.4rem 0 0.5rem;
+  color: #ffffff;
+  font-size: 1.02rem;
+}
+
+.chapter-content ul,
+.chapter-content ol {
+  color: var(--muted);
+}
+
+.chapter-content li {
+  margin-bottom: 0.45rem;
+}
+
+.guide-note {
+  color: #aaaaaa;
+  font-size: 0.92rem;
+}
+
+.guide-figure {
+  margin: 1.25rem 0 0;
+  padding: 0.75rem;
+  border: 1px solid var(--workspace-line);
+  border-radius: 16px;
+  background: rgba(255, 255, 255, 0.035);
+}
+
+.guide-figure img {
+  width: 100%;
+  border-radius: 10px;
+  background: #ffffff;
+}
+
+.guide-figure figcaption {
+  padding: 0.75rem 0.25rem 0.15rem;
+  color: var(--muted);
+  font-size: 0.92rem;
+  line-height: 1.5;
+}
+
+.guide-figure-contained {
+  width: min(100%, 760px);
+  margin-inline: auto;
+}
+
+.guide-figure-narrow {
+  width: min(100%, 240px);
+  margin-inline: auto;
+}
+
 .empty-state {
   padding: 1.5rem;
   border: 1px dashed rgba(255, 255, 255, 0.25);
@@ -308,6 +471,13 @@
   .model-grid,
   .phase-grid,
   .question-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .learning-path,
+  .story-map,
+  .concept-grid,
+  .glossary-grid {
     grid-template-columns: 1fr;
   }
 
